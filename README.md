@@ -9,11 +9,13 @@ npm ci
 npm run build
 ```
 
-The production site is generated in `dist/`. The included `docs/` folder is the GitHub Pages build.
+The production site is generated in `dist/`. The `app/` entry is used by Vite and `src/` contains the Vue application.
 
 ## GitHub Pages
 
-In the repository settings, open Pages and choose **Deploy from a branch**. Select the branch containing this project and the `/docs` folder. After rebuilding, copy the contents of `dist/` into `docs/` before pushing an update.
+GitHub Pages serves the built `index.html` and `assets/` from the repository root. In **Settings → Pages**, select **Deploy from a branch**, `main`, and `/(root)`.
+
+After changing the source, run `npm run pages` and commit the updated `index.html` and `assets/` alongside the source changes.
 
 ## Supabase
 
